@@ -1,0 +1,7 @@
+{
+  "name": "OpinionBridge - Group Work Synthesizer",
+  "description": "An intelligent classroom assistant that collects, categorizes, and summarizes student opinions from group discussions using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
